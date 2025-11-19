@@ -2,6 +2,8 @@
 
 Projeto de telemetria com ESP32 (MicroPython) enviando dados para o ThingsBoard via MQTT. Usa sensores DHT22 (temperatura/umidade), LDR (luminosidade) e MPU6050 (aceleração/postura). Inclui diagrama Wokwi para simulação.
 
+![Montagem dos sensores](./esp32.png)
+
 ## Arquivos
 - `main.py`: código principal (WiFi, MQTT e leitura dos sensores)
 - `mpu6050.py`: biblioteca MicroPython para o MPU6050
