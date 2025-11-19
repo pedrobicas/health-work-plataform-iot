@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -37.58, "left": -96.37, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -28.5, "left": 42.6, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "mpu1", "top": 113.8, "left": 40.56, "attrs": { "sa": "1" } },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr1", "top": -31.4, "left": 153, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:VCC", "esp:3V3", "red", [ "v128.5", "h-189.56", "v-219.98" ] ],
+    [ "dht1:SDA", "esp:15", "green", [ "v0" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v99.7", "h-189.56", "v-66.38" ] ],
+    [ "mpu1:VCC", "esp:3V3", "red", [ "h29.04", "v101.22", "h-297.6", "v-229.58" ] ],
+    [ "mpu1:GND", "esp:GND.1", "black", [ "v-13.98", "h29.04", "v96", "h-259.2", "v-85.58" ] ],
+    [ "mpu1:SCL", "esp:22", "purple", [ "v-23.58", "h-66.96", "v-85.58" ] ],
+    [ "mpu1:SDA", "esp:21", "blue", [ "v-13.98", "h-66.96", "v-66.38" ] ],
+    [ "ldr1:VCC", "esp:3V3", "red", [ "v-51.8", "h-449.8", "v58.42" ] ],
+    [ "ldr1:GND", "esp:GND.1", "black", [ "v57.8", "h-220.67", "v139.6", "h-219.53", "v-75.98" ] ],
+    [ "ldr1:OUT", "esp:34", "orange", [ "v38.6", "h-172.07", "v135.2" ] ]
+  ],
+  "dependencies": {}
+}
